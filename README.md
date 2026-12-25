@@ -2,7 +2,7 @@
 
 # Anton Sugito
 
-**Senior Systems Engineer | Modern Workplace · Cloud Infrastructure · Automation**
+**Lead  Systems Engineer | Modern Workplace · Cloud Infrastructure · Automation**
 
 Sydney, Australia
 
