@@ -35,6 +35,11 @@ I am expanding my engineering practice into Azure architecture, infrastructure a
 ### Endpoint Intelligence
 
 An engineering project exploring endpoint telemetry, compliance visibility and operational analytics. Designed as a learning platform for modular application architecture, data-driven decision-making and future cloud integration.
+Every management tool reports its own coverage, so devices that slip between tools, are hard to see. This Python (and Streamlit) dashboard puts patching, Airlock, Intune, Datto RMM data on one single pane of screen.
+
+- Strict input validation, so a broken export fails loudly
+- Metrics separated from the interface
+- 21 automated tests across data, metrics and the running app
 
 **Focus:** Python · Endpoint analytics · Separation of concerns · Operational reporting
 
